@@ -148,7 +148,6 @@
         max-hectares: uint
     }
 )
-
 ;; Research data sharing
 (define-map research-data
     { patent-id: uint, researcher: principal }
