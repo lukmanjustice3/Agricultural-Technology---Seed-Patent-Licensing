@@ -118,7 +118,6 @@
         harvest-report-verified: bool
     }
 )
-
 ;; Sub-licensing for breeding programs
 (define-map sub-licenses
     { parent-license-id: uint, sub-licensee: principal }
