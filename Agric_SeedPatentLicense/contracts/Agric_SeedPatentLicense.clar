@@ -91,7 +91,6 @@
         total-royalties-paid: uint
     }
 )
-
 ;; Harvest reporting for royalty calculation
 (define-map harvest-reports
     { license-id: uint, season: uint }
